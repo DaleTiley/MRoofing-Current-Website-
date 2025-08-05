@@ -1,0 +1,1048 @@
+{
+    "dup_type": "lite",
+    "created": "2025-08-04 12:31:46",
+    "version_dup": "1.5.13",
+    "version_wp": "6.7.2",
+    "version_db": "10.11.13",
+    "version_php": "8.1.33",
+    "version_os": "Linux",
+    "blogname": "Millennium Roofing",
+    "exportOnlyDB": 0,
+    "secure_on": 0,
+    "secure_pass": "$2a$08$blVO9zONHR0PXqPHEDwsVeAoBs7yfJehkqwnbdEMlGOi54IwUh16K",
+    "dbhost": null,
+    "dbname": null,
+    "dbuser": null,
+    "cpnl_host": null,
+    "cpnl_user": null,
+    "cpnl_pass": null,
+    "cpnl_enable": null,
+    "wp_tableprefix": "wp_mr_",
+    "mu_mode": 0,
+    "mu_generation": 0,
+    "mu_siteadmins": [
+        "admin"
+    ],
+    "subsites": [
+        {
+            "id": 1,
+            "domain": "mroofing.co.za",
+            "path": "\/",
+            "blogname": "Millennium Roofing",
+            "blog_prefix": "wp_mr_",
+            "filteredTables": [],
+            "adminUsers": [
+                {
+                    "ID": "1",
+                    "user_login": "dev@mroofing",
+                    "id": "1"
+                },
+                {
+                    "ID": "2",
+                    "user_login": "mroofing",
+                    "id": "2"
+                }
+            ],
+            "fullHomeUrl": "https:\/\/mroofing.co.za",
+            "fullSiteUrl": "https:\/\/mroofing.co.za",
+            "uploadPath": "wp-content\/uploads",
+            "fullUploadPath": "\/usr\/www\/users\/mroofpajcq\/wp-content\/uploads",
+            "fullUploadSafePath": "\/usr\/www\/users\/mroofpajcq\/wp-content\/uploads",
+            "fullUploadUrl": "https:\/\/mroofing.co.za\/wp-content\/uploads",
+            "filteredPaths": []
+        }
+    ],
+    "main_site_id": null,
+    "mu_is_filtered": false,
+    "license_limit": 0,
+    "license_type": 0,
+    "dbInfo": {
+        "buildMode": "MYSQLDUMP",
+        "charSetList": [
+            "utf8mb4",
+            "latin1"
+        ],
+        "collationList": [
+            "latin1_swedish_ci",
+            "utf8mb4_unicode_520_ci"
+        ],
+        "engineList": [
+            "InnoDB"
+        ],
+        "isTablesUpperCase": 0,
+        "isNameUpperCase": 0,
+        "name": "mroofpajcq_wdp_db1",
+        "tablesBaseCount": 44,
+        "tablesFinalCount": 44,
+        "muFilteredTableCount": 0,
+        "tablesRowCount": 8576,
+        "tablesSizeOnDisk": 43270144,
+        "tablesList": {
+            "wp_mr_actionscheduler_actions": {
+                "inaccurateRows": 17,
+                "insertedRows": 17,
+                "size": 163840
+            },
+            "wp_mr_actionscheduler_claims": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_actionscheduler_groups": {
+                "inaccurateRows": 3,
+                "insertedRows": 3,
+                "size": 32768
+            },
+            "wp_mr_actionscheduler_logs": {
+                "inaccurateRows": 33,
+                "insertedRows": 33,
+                "size": 49152
+            },
+            "wp_mr_aioseo_blc_cache": {
+                "inaccurateRows": 51,
+                "insertedRows": 52,
+                "size": 49152
+            },
+            "wp_mr_aioseo_blc_links": {
+                "inaccurateRows": 50,
+                "insertedRows": 50,
+                "size": 81920
+            },
+            "wp_mr_aioseo_blc_link_status": {
+                "inaccurateRows": 24,
+                "insertedRows": 24,
+                "size": 32768
+            },
+            "wp_mr_aioseo_blc_notifications": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 81920
+            },
+            "wp_mr_aioseo_blc_posts": {
+                "inaccurateRows": 51,
+                "insertedRows": 51,
+                "size": 32768
+            },
+            "wp_mr_aioseo_cache": {
+                "inaccurateRows": 16,
+                "insertedRows": 16,
+                "size": 196608
+            },
+            "wp_mr_aioseo_crawl_cleanup_blocked_args": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mr_aioseo_crawl_cleanup_logs": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_aioseo_notifications": {
+                "inaccurateRows": 39,
+                "insertedRows": 43,
+                "size": 491520
+            },
+            "wp_mr_aioseo_posts": {
+                "inaccurateRows": 430,
+                "insertedRows": 431,
+                "size": 376832
+            },
+            "wp_mr_aioseo_seo_analyzer_results": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_aioseo_writing_assistant_keywords": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mr_aioseo_writing_assistant_posts": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mr_asenha_failed_logins": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_commentmeta": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mr_comments": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 98304
+            },
+            "wp_mr_duplicator_packages": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 32768
+            },
+            "wp_mr_e_events": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 32768
+            },
+            "wp_mr_links": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_options": {
+                "inaccurateRows": 458,
+                "insertedRows": 469,
+                "size": 2719744
+            },
+            "wp_mr_postmeta": {
+                "inaccurateRows": 6090,
+                "insertedRows": 6264,
+                "size": 29540352
+            },
+            "wp_mr_posts": {
+                "inaccurateRows": 998,
+                "insertedRows": 1067,
+                "size": 8126464
+            },
+            "wp_mr_revslider_css": {
+                "inaccurateRows": 109,
+                "insertedRows": 109,
+                "size": 147456
+            },
+            "wp_mr_revslider_css_bkp": {
+                "inaccurateRows": 47,
+                "insertedRows": 47,
+                "size": 32768
+            },
+            "wp_mr_revslider_layer_animations": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mr_revslider_layer_animations_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mr_revslider_navigations": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mr_revslider_navigations_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 16384
+            },
+            "wp_mr_revslider_sliders": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 32768
+            },
+            "wp_mr_revslider_sliders_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_revslider_slides": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 32768
+            },
+            "wp_mr_revslider_slides_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_revslider_static_slides": {
+                "inaccurateRows": 1,
+                "insertedRows": 1,
+                "size": 32768
+            },
+            "wp_mr_revslider_static_slides_bkp": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 32768
+            },
+            "wp_mr_termmeta": {
+                "inaccurateRows": 0,
+                "insertedRows": 0,
+                "size": 49152
+            },
+            "wp_mr_terms": {
+                "inaccurateRows": 10,
+                "insertedRows": 10,
+                "size": 49152
+            },
+            "wp_mr_term_relationships": {
+                "inaccurateRows": 50,
+                "insertedRows": 50,
+                "size": 32768
+            },
+            "wp_mr_term_taxonomy": {
+                "inaccurateRows": 10,
+                "insertedRows": 10,
+                "size": 49152
+            },
+            "wp_mr_usermeta": {
+                "inaccurateRows": 83,
+                "insertedRows": 83,
+                "size": 81920
+            },
+            "wp_mr_users": {
+                "inaccurateRows": 2,
+                "insertedRows": 2,
+                "size": 65536
+            }
+        },
+        "lowerCaseTableNames": 0,
+        "dbEngine": "MariaDB",
+        "version": "10.11.13",
+        "versionComment": "mariadb.org binary distribution",
+        "viewCount": 0,
+        "procCount": 0,
+        "funcCount": 0,
+        "triggerList": []
+    },
+    "packInfo": {
+        "packageId": 2,
+        "packageName": "20250804_millenniumroofing",
+        "packageHash": "1ad44df-04123146",
+        "secondaryHash": "687a01f-04123146"
+    },
+    "fileInfo": {
+        "dirCount": 7352,
+        "fileCount": 58336,
+        "size": 2644092003
+    },
+    "wpInfo": {
+        "version": "6.7.2",
+        "is_multisite": false,
+        "network_id": 1,
+        "targetRoot": "\/usr\/www\/users\/mroofpajcq",
+        "targetPaths": [
+            "\/usr\/www\/users\/mroofpajcq"
+        ],
+        "adminUsers": [
+            {
+                "ID": "1",
+                "user_login": "dev@mroofing",
+                "id": "1"
+            },
+            {
+                "ID": "2",
+                "user_login": "mroofing",
+                "id": "2"
+            }
+        ],
+        "configs": {
+            "defines": {
+                "ABSPATH": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/",
+                    "inWpConfig": true
+                },
+                "DB_CHARSET": {
+                    "value": "utf8",
+                    "inWpConfig": true
+                },
+                "DB_COLLATE": {
+                    "value": "",
+                    "inWpConfig": true
+                },
+                "AUTH_KEY": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "SECURE_AUTH_KEY": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "LOGGED_IN_KEY": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "NONCE_KEY": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "AUTH_SALT": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "SECURE_AUTH_SALT": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "LOGGED_IN_SALT": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "NONCE_SALT": {
+                    "value": "put your unique phrase here",
+                    "inWpConfig": true
+                },
+                "WP_SITEURL": {
+                    "value": "https:\/\/mroofing.co.za\/",
+                    "inWpConfig": true
+                },
+                "WP_CONTENT_DIR": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content",
+                    "inWpConfig": false
+                },
+                "WP_CONTENT_URL": {
+                    "value": "https:\/\/mroofing.co.za\/wp-content",
+                    "inWpConfig": false
+                },
+                "WP_PLUGIN_DIR": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "WP_PLUGIN_URL": {
+                    "value": "https:\/\/mroofing.co.za\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "PLUGINDIR": {
+                    "value": "wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "AUTOSAVE_INTERVAL": {
+                    "value": 60,
+                    "inWpConfig": false
+                },
+                "WP_POST_REVISIONS": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "COOKIE_DOMAIN": {
+                    "value": "",
+                    "inWpConfig": false
+                },
+                "MULTISITE": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG": {
+                    "value": true,
+                    "inWpConfig": true
+                },
+                "SCRIPT_DEBUG": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG_LOG": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_DEBUG_DISPLAY": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "WP_MEMORY_LIMIT": {
+                    "value": "40M",
+                    "inWpConfig": false
+                },
+                "WP_MAX_MEMORY_LIMIT": {
+                    "value": "256M",
+                    "inWpConfig": false
+                },
+                "WP_CACHE": {
+                    "value": false,
+                    "inWpConfig": false
+                },
+                "WP_LANG_DIR": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content\/languages",
+                    "inWpConfig": false
+                },
+                "FS_CHMOD_DIR": {
+                    "value": 493,
+                    "inWpConfig": false
+                },
+                "FS_CHMOD_FILE": {
+                    "value": 420,
+                    "inWpConfig": false
+                },
+                "WP_CRON_LOCK_TIMEOUT": {
+                    "value": 60,
+                    "inWpConfig": false
+                },
+                "COOKIEPATH": {
+                    "value": "\/",
+                    "inWpConfig": false
+                },
+                "SITECOOKIEPATH": {
+                    "value": "\/",
+                    "inWpConfig": false
+                },
+                "ADMIN_COOKIE_PATH": {
+                    "value": "\/wp-admin",
+                    "inWpConfig": false
+                },
+                "PLUGINS_COOKIE_PATH": {
+                    "value": "\/wp-content\/plugins",
+                    "inWpConfig": false
+                },
+                "TEMPLATEPATH": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content\/themes\/byron",
+                    "inWpConfig": false
+                },
+                "STYLESHEETPATH": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content\/themes\/byron-child",
+                    "inWpConfig": false
+                },
+                "EMPTY_TRASH_DAYS": {
+                    "value": 30,
+                    "inWpConfig": false
+                },
+                "FORCE_SSL_ADMIN": {
+                    "value": true,
+                    "inWpConfig": false
+                },
+                "WPMU_PLUGIN_DIR": {
+                    "value": "\/usr\/www\/users\/mroofpajcq\/wp-content\/mu-plugins",
+                    "inWpConfig": false
+                },
+                "WPMU_PLUGIN_URL": {
+                    "value": "https:\/\/mroofing.co.za\/wp-content\/mu-plugins",
+                    "inWpConfig": false
+                },
+                "MUPLUGINDIR": {
+                    "value": "wp-content\/mu-plugins",
+                    "inWpConfig": false
+                }
+            },
+            "realValues": {
+                "siteUrl": "https:\/\/mroofing.co.za",
+                "homeUrl": "https:\/\/mroofing.co.za",
+                "loginUrl": "https:\/\/mroofing.co.za\/wp-login.php",
+                "contentUrl": "https:\/\/mroofing.co.za\/wp-content",
+                "uploadBaseUrl": "https:\/\/mroofing.co.za\/wp-content\/uploads",
+                "pluginsUrl": "https:\/\/mroofing.co.za\/wp-content\/plugins",
+                "mupluginsUrl": "https:\/\/mroofing.co.za\/wp-content\/mu-plugins",
+                "themesUrl": "https:\/\/mroofing.co.za\/wp-content\/themes",
+                "originalPaths": {
+                    "home": "\/usr\/www\/users\/mroofpajcq",
+                    "abs": "\/usr\/www\/users\/mroofpajcq",
+                    "wpconfig": "\/usr\/www\/users\/mroofpajcq",
+                    "wpcontent": "\/usr\/www\/users\/mroofpajcq\/wp-content",
+                    "uploads": "\/usr\/www\/users\/mroofpajcq\/wp-content\/uploads",
+                    "plugins": "\/usr\/www\/users\/mroofpajcq\/wp-content\/plugins",
+                    "muplugins": "\/usr\/www\/users\/mroofpajcq\/wp-content\/mu-plugins",
+                    "themes": "\/usr\/www\/users\/mroofpajcq\/wp-content\/themes"
+                },
+                "archivePaths": {
+                    "home": "\/usr\/www\/users\/mroofpajcq",
+                    "abs": "\/usr\/www\/users\/mroofpajcq",
+                    "wpconfig": "\/usr\/www\/users\/mroofpajcq",
+                    "wpcontent": "\/usr\/www\/users\/mroofpajcq\/wp-content",
+                    "uploads": "\/usr\/www\/users\/mroofpajcq\/wp-content\/uploads",
+                    "plugins": "\/usr\/www\/users\/mroofpajcq\/wp-content\/plugins",
+                    "muplugins": "\/usr\/www\/users\/mroofpajcq\/wp-content\/mu-plugins",
+                    "themes": "\/usr\/www\/users\/mroofpajcq\/wp-content\/themes"
+                }
+            }
+        },
+        "plugins": {
+            "admin-site-enhancements\/admin-site-enhancements.php": {
+                "slug": "admin-site-enhancements\/admin-site-enhancements.php",
+                "name": "Admin and Site Enhancements (ASE)",
+                "version": "7.9.4",
+                "pluginURI": "https:\/\/www.wpase.com\/plugin-uri",
+                "author": "wpase.com",
+                "authorURI": "https:\/\/www.wpase.com\/author-uri",
+                "description": "Easily enable enhancements and features that usually require multiple plugins.",
+                "title": "Admin and Site Enhancements (ASE)",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "all-in-one-seo-pack\/all_in_one_seo_pack.php": {
+                "slug": "all-in-one-seo-pack\/all_in_one_seo_pack.php",
+                "name": "All in One SEO",
+                "version": "4.8.5",
+                "pluginURI": "https:\/\/aioseo.com\/",
+                "author": "All in One SEO Team",
+                "authorURI": "https:\/\/aioseo.com\/",
+                "description": "SEO for WordPress. Features like XML Sitemaps, SEO for custom post types, SEO for blogs, business sites, ecommerce sites, and much more. More than 100 million downloads since 2007.",
+                "title": "All in One SEO",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "broken-link-checker-seo\/aioseo-broken-link-checker.php": {
+                "slug": "broken-link-checker-seo\/aioseo-broken-link-checker.php",
+                "name": "Broken Link Checker by AIOSEO",
+                "version": "1.2.5",
+                "pluginURI": "https:\/\/aioseo.com\/broken-link-checker",
+                "author": "All in One SEO Team",
+                "authorURI": "https:\/\/aioseo.com",
+                "description": "Monitor and test all internal and external links on your site for broken links. By AIOSEO, the original SEO plugin for WordPress.",
+                "title": "Broken Link Checker by AIOSEO",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "contact-form-7\/wp-contact-form-7.php": {
+                "slug": "contact-form-7\/wp-contact-form-7.php",
+                "name": "Contact Form 7",
+                "version": "6.1",
+                "pluginURI": "https:\/\/contactform7.com\/",
+                "author": "Takayuki Miyoshi",
+                "authorURI": "https:\/\/ideasilo.wordpress.com\/",
+                "description": "Just another contact form plugin. Simple but flexible.",
+                "title": "Contact Form 7",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "custom-post-type-ui\/custom-post-type-ui.php": {
+                "slug": "custom-post-type-ui\/custom-post-type-ui.php",
+                "name": "Custom Post Type UI",
+                "version": "1.18.0",
+                "pluginURI": "https:\/\/github.com\/WebDevStudios\/custom-post-type-ui\/",
+                "author": "WebDevStudios",
+                "authorURI": "https:\/\/webdevstudios.com\/",
+                "description": "Admin UI panel for registering custom post types and taxonomies",
+                "title": "Custom Post Type UI",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "duplicate-page\/duplicatepage.php": {
+                "slug": "duplicate-page\/duplicatepage.php",
+                "name": "Duplicate Page",
+                "version": "4.5.5",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/duplicate-page\/",
+                "author": "mndpsingh287",
+                "authorURI": "https:\/\/profiles.wordpress.org\/mndpsingh287\/",
+                "description": "Duplicate Posts, Pages and Custom Posts using single click.",
+                "title": "Duplicate Page",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "duplicator\/duplicator.php": {
+                "slug": "duplicator\/duplicator.php",
+                "name": "Duplicator",
+                "version": "1.5.13",
+                "pluginURI": "https:\/\/duplicator.com\/",
+                "author": "Duplicator",
+                "authorURI": "https:\/\/duplicator.com\/",
+                "description": "Migrate and backup a copy of your WordPress files and database. Duplicate and move a site from one location to another quickly.",
+                "title": "Duplicator",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "elementor\/elementor.php": {
+                "slug": "elementor\/elementor.php",
+                "name": "Elementor",
+                "version": "3.30.4",
+                "pluginURI": "https:\/\/elementor.com\/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash",
+                "author": "Elementor.com",
+                "authorURI": "https:\/\/elementor.com\/?utm_source=wp-plugins&utm_campaign=author-uri&utm_medium=wp-dash",
+                "description": "The Elementor Website Builder has it all: drag and drop page builder, pixel perfect design, mobile responsive editing, and more. Get started now!",
+                "title": "Elementor",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "google-analytics-for-wordpress\/googleanalytics.php": {
+                "slug": "google-analytics-for-wordpress\/googleanalytics.php",
+                "name": "Google Analytics for WordPress by MonsterInsights",
+                "version": "9.6.1",
+                "pluginURI": "https:\/\/www.monsterinsights.com\/?utm_source=liteplugin&utm_medium=pluginheader&utm_campaign=pluginurl&utm_content=7%2E0%2E0",
+                "author": "MonsterInsights",
+                "authorURI": "https:\/\/www.monsterinsights.com\/lite\/?utm_source=liteplugin&utm_medium=pluginheader&utm_campaign=authoruri&utm_content=7%2E0%2E0",
+                "description": "The best Google Analytics plugin for WordPress. See how visitors find and use your website, so you can keep them coming back.",
+                "title": "Google Analytics for WordPress by MonsterInsights",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "worker\/init.php": {
+                "slug": "worker\/init.php",
+                "name": "ManageWP - Worker",
+                "version": "4.9.23",
+                "pluginURI": "https:\/\/managewp.com",
+                "author": "GoDaddy",
+                "authorURI": "https:\/\/godaddy.com",
+                "description": "We help you efficiently manage all your WordPress websites. <strong>Updates, backups, 1-click login, migrations, security<\/strong> and more, on one dashboard. This service comes in two versions: standalone <a href=\"https:\/\/managewp.com\">ManageWP<\/a> service that focuses on website management, and <a href=\"https:\/\/godaddy.com\/pro\">GoDaddy Pro<\/a> that includes additional tools for hosting, client management, lead generation, and more.",
+                "title": "ManageWP - Worker",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "masterlayer-addons-for-elementor\/masterlayer-addons-for-elementor.php": {
+                "slug": "masterlayer-addons-for-elementor\/masterlayer-addons-for-elementor.php",
+                "name": "Masterlayer Addons for Elementor",
+                "version": "1.0",
+                "pluginURI": "https:\/\/ninzio.com\/",
+                "author": "Masterlayer",
+                "authorURI": "https:\/\/ninzio.com\/",
+                "description": "Premium quality widgets for use in Elementor page builder.",
+                "title": "Masterlayer Addons for Elementor",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "mailchimp-for-wp\/mailchimp-for-wp.php": {
+                "slug": "mailchimp-for-wp\/mailchimp-for-wp.php",
+                "name": "MC4WP: Mailchimp for WordPress",
+                "version": "4.10.6",
+                "pluginURI": "https:\/\/www.mc4wp.com\/#utm_source=wp-plugin&utm_medium=mailchimp-for-wp&utm_campaign=plugins-page",
+                "author": "ibericode",
+                "authorURI": "https:\/\/www.ibericode.com\/",
+                "description": "Mailchimp for WordPress by ibericode. Adds various highly effective sign-up methods to your site.",
+                "title": "MC4WP: Mailchimp for WordPress",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "meta-tag-manager\/meta-tag-manager.php": {
+                "slug": "meta-tag-manager\/meta-tag-manager.php",
+                "name": "Meta Tag Manager",
+                "version": "3.2",
+                "pluginURI": "https:\/\/metatagmanager.com",
+                "author": "Pixelite",
+                "authorURI": "https:\/\/pixelite.com\/?utm_source=plugin-header&utm_medium=plugin&utm_campaign=plugin",
+                "description": "A simple plugin to manage meta tags and other meta data that appear on aread of your site or individual posts. This can be used for verifiying google adding open graph tags, SEO meta and more.",
+                "title": "Meta Tag Manager",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "one-click-demo-import\/one-click-demo-import.php": {
+                "slug": "one-click-demo-import\/one-click-demo-import.php",
+                "name": "One Click Demo Import",
+                "version": "3.3.0",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/one-click-demo-import\/",
+                "author": "OCDI",
+                "authorURI": "https:\/\/ocdi.com",
+                "description": "Import your content, widgets and theme settings with one click. Theme authors! Enable simple demo import for your theme demo data.",
+                "title": "One Click Demo Import",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "optinmonster\/optin-monster-wp-api.php": {
+                "slug": "optinmonster\/optin-monster-wp-api.php",
+                "name": "OptinMonster",
+                "version": "2.16.19",
+                "pluginURI": "https:\/\/optinmonster.com",
+                "author": "OptinMonster Popup Builder Team",
+                "authorURI": "https:\/\/optinmonster.com",
+                "description": "OptinMonster is the best WordPress popup builder plugin that helps you grow your email newsletter list and sales with email popups, exit intent popups, floating bars and more!",
+                "title": "OptinMonster",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wpcf7-redirect\/wpcf7-redirect.php": {
+                "slug": "wpcf7-redirect\/wpcf7-redirect.php",
+                "name": "Redirection for Contact Form 7",
+                "version": "3.2.4",
+                "pluginURI": "",
+                "author": "Themeisle",
+                "authorURI": "http:\/\/themeisle.com",
+                "description": "The ultimate add-on for Contact Form 7 - redirect to any page after submission, fire scripts, save submissions in database, and much more options to make Contact Form 7 powerful than ever.",
+                "title": "Redirection for Contact Form 7",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "revslider\/revslider.php": {
+                "slug": "revslider\/revslider.php",
+                "name": "Slider Revolution",
+                "version": "6.6.12",
+                "pluginURI": "https:\/\/www.sliderrevolution.com\/",
+                "author": "ThemePunch",
+                "authorURI": "https:\/\/themepunch.com\/",
+                "description": "Slider Revolution - More than just a WordPress Slider",
+                "title": "Slider Revolution",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "updraftplus\/updraftplus.php": {
+                "slug": "updraftplus\/updraftplus.php",
+                "name": "UpdraftPlus - Backup\/Restore",
+                "version": "1.25.6",
+                "pluginURI": "https:\/\/updraftplus.com",
+                "author": "TeamUpdraft, DavidAnderson",
+                "authorURI": "https:\/\/updraftplus.com",
+                "description": "Backup and restore: take backups locally, or backup to Amazon S3, Dropbox, Google Drive, Rackspace, (S)FTP, WebDAV & email, on automatic schedules.",
+                "title": "UpdraftPlus - Backup\/Restore",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "insert-headers-and-footers\/ihaf.php": {
+                "slug": "insert-headers-and-footers\/ihaf.php",
+                "name": "WPCode Lite",
+                "version": "2.2.8",
+                "pluginURI": "https:\/\/www.wpcode.com\/",
+                "author": "WPCode",
+                "authorURI": "https:\/\/www.wpcode.com\/",
+                "description": "Easily add code snippets in WordPress. Insert scripts to the header and footer, add PHP code snippets with conditional logic, insert ads pixel, custom content, and more.",
+                "title": "WPCode Lite",
+                "networkActive": false,
+                "active": false,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wp-rollback\/wp-rollback.php": {
+                "slug": "wp-rollback\/wp-rollback.php",
+                "name": "WP Rollback",
+                "version": "3.0.2",
+                "pluginURI": "https:\/\/wprollback.com\/",
+                "author": "WP Rollback",
+                "authorURI": "https:\/\/wprollback.com\/",
+                "description": "Rollback (or forward) any WordPress.org plugin, theme or block like a boss.",
+                "title": "WP Rollback",
+                "networkActive": false,
+                "active": false,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "wp-user-avatars\/wp-user-avatars.php": {
+                "slug": "wp-user-avatars\/wp-user-avatars.php",
+                "name": "WP User Avatars",
+                "version": "1.4.1",
+                "pluginURI": "https:\/\/wordpress.org\/plugins\/wp-user-avatars\/",
+                "author": "Triple J Software, Inc.",
+                "authorURI": "https:\/\/jjj.software",
+                "description": "Allow registered users to upload & select their own avatars",
+                "title": "WP User Avatars",
+                "networkActive": false,
+                "active": true,
+                "mustUse": false,
+                "dropIns": false
+            },
+            "elementor-safe-mode.php": {
+                "slug": "elementor-safe-mode.php",
+                "name": "Elementor Safe Mode",
+                "version": "1.0.0",
+                "pluginURI": "https:\/\/elementor.com\/?utm_source=safe-mode&utm_campaign=plugin-uri&utm_medium=wp-dash",
+                "author": "Elementor.com",
+                "authorURI": "https:\/\/elementor.com\/?utm_source=safe-mode&utm_campaign=author-uri&utm_medium=wp-dash",
+                "description": "Safe Mode allows you to troubleshoot issues by only loading the editor, without loading the theme or any other plugin.",
+                "title": "Elementor Safe Mode",
+                "networkActive": false,
+                "active": false,
+                "mustUse": true,
+                "dropIns": false
+            },
+            "0-worker.php": {
+                "slug": "0-worker.php",
+                "name": "ManageWP - Worker Loader",
+                "version": "1.0.0",
+                "pluginURI": "https:\/\/managewp.com",
+                "author": "GoDaddy",
+                "authorURI": "https:\/\/godaddy.com",
+                "description": "This is automatically generated by the ManageWP Worker plugin to increase performance and reliability. It is automatically disabled when disabling the main plugin.",
+                "title": "ManageWP - Worker Loader",
+                "networkActive": false,
+                "active": false,
+                "mustUse": true,
+                "dropIns": false
+            }
+        },
+        "themes": {
+            "byron-child": {
+                "slug": "byron-child",
+                "themeName": "Byron Child",
+                "version": "1.0",
+                "themeURI": "",
+                "parentTheme": "byron",
+                "template": "byron",
+                "stylesheet": "byron-child",
+                "description": "Construction Engineering and Architecture WordPress Theme",
+                "author": "Ninzio",
+                "authorURI": "",
+                "tags": [],
+                "isAllowed": true,
+                "isActive": true,
+                "defaultTheme": false
+            },
+            "byron-disabled": {
+                "slug": "byron-disabled",
+                "themeName": "Byron",
+                "version": "1.15",
+                "themeURI": "https:\/\/ninzio.com\/byron",
+                "parentTheme": false,
+                "template": "byron-disabled",
+                "stylesheet": "byron-disabled",
+                "description": "Byron WordPress Theme",
+                "author": "Ninzio",
+                "authorURI": "https:\/\/themeforest.net\/user\/ninzio",
+                "tags": [
+                    "left-sidebar",
+                    "right-sidebar",
+                    "custom-background",
+                    "custom-colors",
+                    "custom-header",
+                    "custom-menu",
+                    "editor-style",
+                    "featured-images",
+                    "post-formats",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": false
+            },
+            "byron": {
+                "slug": "byron",
+                "themeName": "Byron",
+                "version": "1.15",
+                "themeURI": "https:\/\/ninzio.com\/byron",
+                "parentTheme": false,
+                "template": "byron",
+                "stylesheet": "byron",
+                "description": "Byron WordPress Theme",
+                "author": "Ninzio",
+                "authorURI": "https:\/\/themeforest.net\/user\/ninzio",
+                "tags": [
+                    "left-sidebar",
+                    "right-sidebar",
+                    "custom-background",
+                    "custom-colors",
+                    "custom-header",
+                    "custom-menu",
+                    "editor-style",
+                    "featured-images",
+                    "post-formats",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": false
+            },
+            "twentytwentyfive": {
+                "slug": "twentytwentyfive",
+                "themeName": "Twenty Twenty-Five",
+                "version": "1.0",
+                "themeURI": "https:\/\/wordpress.org\/themes\/twentytwentyfive\/",
+                "parentTheme": false,
+                "template": "twentytwentyfive",
+                "stylesheet": "twentytwentyfive",
+                "description": "Twenty Twenty-Five emphasizes simplicity and adaptability. It offers flexible design options, supported by a variety of patterns for different page types, such as services and landing pages, making it ideal for building personal blogs, professional portfolios, online magazines, or business websites. Its templates cater to various blog styles, from text-focused to image-heavy layouts. Additionally, it supports international typography and diverse color palettes, ensuring accessibility and customization for users worldwide.",
+                "author": "the WordPress team",
+                "authorURI": "https:\/\/wordpress.org",
+                "tags": [
+                    "one-column",
+                    "custom-colors",
+                    "custom-menu",
+                    "custom-logo",
+                    "editor-style",
+                    "featured-images",
+                    "full-site-editing",
+                    "block-patterns",
+                    "rtl-language-support",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready",
+                    "wide-blocks",
+                    "block-styles",
+                    "style-variations",
+                    "accessibility-ready",
+                    "blog",
+                    "portfolio",
+                    "news"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": true
+            },
+            "twentytwentyfour": {
+                "slug": "twentytwentyfour",
+                "themeName": "Twenty Twenty-Four",
+                "version": "1.3",
+                "themeURI": "https:\/\/wordpress.org\/themes\/twentytwentyfour\/",
+                "parentTheme": false,
+                "template": "twentytwentyfour",
+                "stylesheet": "twentytwentyfour",
+                "description": "Twenty Twenty-Four is designed to be flexible, versatile and applicable to any website. Its collection of templates and patterns tailor to different needs, such as presenting a business, blogging and writing or showcasing work. A multitude of possibilities open up with just a few adjustments to color and typography. Twenty Twenty-Four comes with style variations and full page designs to help speed up the site building process, is fully compatible with the site editor, and takes advantage of new design tools introduced in WordPress 6.4.",
+                "author": "the WordPress team",
+                "authorURI": "https:\/\/wordpress.org",
+                "tags": [
+                    "one-column",
+                    "custom-colors",
+                    "custom-menu",
+                    "custom-logo",
+                    "editor-style",
+                    "featured-images",
+                    "full-site-editing",
+                    "block-patterns",
+                    "rtl-language-support",
+                    "sticky-post",
+                    "threaded-comments",
+                    "translation-ready",
+                    "wide-blocks",
+                    "block-styles",
+                    "style-variations",
+                    "accessibility-ready",
+                    "blog",
+                    "portfolio",
+                    "news"
+                ],
+                "isAllowed": true,
+                "isActive": false,
+                "defaultTheme": false
+            }
+        }
+    },
+    "defaultStorageId": -1,
+    "components": [
+        "package_component_db",
+        "package_component_core",
+        "package_component_plugins",
+        "package_component_themes",
+        "package_component_uploads",
+        "package_component_other"
+    ],
+    "opts_delete": "[\"duplicator_ui_view_state\",\"duplicator_package_active\",\"duplicator_settings\",\"duplicator_is_pro_enable_notice_dismissed\"]",
+    "brand": {
+        "name": "Duplicator",
+        "isDefault": true,
+        "logo": "<i class=\"fa fa-bolt fa-sm\"><\/i> Duplicator",
+        "enabled": false,
+        "style": []
+    },
+    "overwriteInstallerParams": {
+        "blogname": {
+            "value": "Millennium Roofing"
+        }
+    },
+    "installer_base_name": "installer.php.bak",
+    "installer_backup_name": "20250804_millenniumroofing_1ad44df99d9702159671_20250804123146_installer-backup.php",
+    "package_name": "20250804_millenniumroofing_1ad44df99d9702159671_20250804123146_archive.zip",
+    "package_hash": "1ad44df-04123146",
+    "package_notes": ""
+}

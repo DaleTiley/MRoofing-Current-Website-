@@ -1,0 +1,307 @@
+/**
+ * Theme Name: Byron Child
+ * Template: byron
+ * Version: 1.0
+ * Description: Construction Engineering and Architecture WordPress Theme
+ * Author: Ninzio
+ **/
+
+.text-blue{
+    color: #24B3FF;
+}
+
+.text-white{
+    color: #ffffff;
+}
+
+.fullwidth-container,
+.fullwidth-container .elementor-widget-wrap{
+    padding: 0!important;
+}
+
+.elementor-page-2491 .fullwidth-container .elementor-container{
+    max-width: 100%!important;
+}
+
+#site-header{
+    background-color: #001C2B;
+}
+
+.header-top{
+    background-color: #02324B;
+    border: none;
+}
+
+.header-top .topbar-right{
+    padding: 0 18px 0 0;
+}
+
+.header-info .content:before, .header-info a, .header-socials a{
+    color: #ffffff;
+}
+
+#c_col_icons .elementor-column:nth-child(1) .elementor-element .master-icon-box .icon-wrap .fe-user-x::before{
+    content: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/quality.png');
+    position: relative;
+    top: 7px;
+}
+#c_col_icons .elementor-column:nth-child(2) .elementor-element .master-icon-box .icon-wrap .fe-user-x::before{
+    content: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/design.png');
+    position: relative;
+    top: 7px;
+}
+#c_col_icons .elementor-column:nth-child(3) .elementor-element .master-icon-box .icon-wrap .fe-user-x::before{
+    content: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/price.png');
+    position: relative;
+    top: 7px;
+}
+#c_col_icons .elementor-column:nth-child(4) .elementor-element .master-icon-box .icon-wrap .fe-user-x::before{
+    content: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/team.png');
+    position: relative;
+    top: 11px;
+}
+
+#our_clients .master-testimonial{
+    background: #24B3FF8C;
+    border: none;
+    margin-top: 20px;
+}
+
+#our_clients .master-testimonial .avatar{
+    display: none;
+}
+
+#our_clients .master-testimonial .content-wrap{
+    display: flex;
+    flex-direction: column;
+    padding: 45px 15px 0 15px;
+    /* justify-content: center; */
+    align-items: center;
+    min-height: 280px;
+}
+
+#our_clients .master-testimonial .content-wrap h3{
+    color: #ffffff;
+}
+
+#our_clients .master-testimonial .content-wrap .role{
+    color: #24B3FF;
+}
+
+#our_clients .master-testimonial .quotes{
+    display: none;
+}
+
+#our_clients .master-testimonial .comment p{
+    color: #ffffff;
+    margin-bottom: 0;
+    font-size: 22px;
+    font-style: italic;
+}
+
+#our_clients .hover-effect-style-2 .master-testimonial:hover:before{
+    background: #ffffff;
+}
+
+.team-container>.elementor-container>.elementor-column>.elementor-widget-wrap>.elementor-section,
+.team-container>.elementor-container>.elementor-column>.elementor-widget-wrap>.elementor-section>.elementor-container{
+    height: 100%;
+}
+
+/* #our_products .elementor-column:nth-child(1) .elementor-element .master-icon-box .icon-wrap .fe-user-x::before{
+    content: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/timber.png');
+    position: relative;
+    top: 7px;
+} */
+
+.productcicon1 .fe-user-x::before {
+    content: '';
+    background-image: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/timber.png');
+    background-size: 45px 35px;
+    display: inline-block;
+    width: 45px;
+    height: 35px;
+    top: 3px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.productcicon2 .fe-user-x::before {
+    content: '';
+    background-image: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/nails.png');
+    background-size: 30px 35px;
+    display: inline-block;
+    width: 30px;
+    height: 35px;
+    top: 3px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.productcicon3 .fe-user-x::before {
+    content: '';
+    background-image: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/rooficon.png');
+    background-size: 45px 35px;
+    display: inline-block;
+    width: 45px;
+    height: 35px;
+    top: 3px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.productcicon4 .fe-user-x::before {
+    content: '';
+    background-image: url('https://clientbeta.co.za/clients/www.mroofing.co.za/wp-content/uploads/2023/06/tiles.png');
+    background-size: 45px 35px;
+    display: inline-block;
+    width: 45px;
+    height: 35px;
+    top: 3px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.elementor-page-2296 p{
+    margin: 0;
+}
+
+.cf7-style-2 .byron-cf7-0 .wpcf7 input, .cf7-style-2 .byron-cf7-0 .wpcf7 textarea{
+    background-color: #ffffff!important;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 320px;
+    height: 100%;
+    background-size: cover!important;
+    background-position: center!important;
+}
+
+/* .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+} */
+
+.project-grid-wrapper{
+    /* display: flex; */
+}
+
+.project-block{
+    width: 33%;
+    height: 300px;
+    background-size: cover;
+    float: left;
+}
+
+.project-block:hover .project-overlay{
+    display: block;
+}
+
+.project-overlay{
+    display: none;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), linear-gradient(180deg, rgba(2, 50, 75, 0.6) 0%, rgba(89, 170, 213, 0.6) 100%);
+}
+
+.overlay-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    height: 100%;
+    padding: 20px;
+}
+
+.overlay-content h2{
+    margin-bottom: 10px;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.overlay-content p{
+    margin-bottom: 0;
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: 400;
+}
+
+.project-tags{
+    background:#24B3FF;
+    padding: 0px 15px;
+    border-radius: 20px;
+    width: auto;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+#bottom::before{
+    display: none!important;
+}
+
+#footer-widgets .widget_custom_html ul li {
+    padding: 14px 0;
+    border-bottom: 1px solid #2f3b50;
+    font-size: 17px!important;
+}
+
+#footer .widget.widget_custom_html i{
+    color: var(--e-global-color-accent);
+}
+
+@media only screen and (min-width: 1024px) {
+    #footer-widgets .footer-grid .span_1_of_4:nth-child(1){
+       width: 30%;
+    }
+
+    #footer-widgets .footer-grid .span_1_of_4:nth-child(2){
+       width: 20%;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1100px) {
+    .team-container>.elementor-container{
+        flex-direction: column!important;
+    }
+
+    .team-container>.elementor-container>.elementor-col-50{
+        width: 100%!important;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .fullwidth-container .main-heading, 
+    .fullwidth-container .elementor-widget-mae-button{
+        padding: 0 5%!important;
+    }
+
+    .team-image{
+        height: 220px!important;
+    }
+
+    .project-block{
+        width: 50%;
+    }
+
+    .footer-grid #widget_links-1{
+        margin-bottom: 0;
+    }
+
+    .footer-grid #widget_links-2.widget_links .widget-title{
+        display: none;
+    }
+}

@@ -1,0 +1,535 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 3600
+Files info:
+Site URL = https://clientbeta.co.za/clients/www.mroofing.co.za
+Data file = /usr/www/users/clienr/clients/www.mroofing.co.za/wp-content/uploads/2023/06/demo-content-import-file_2023-06-08__07-44-07.xml
+Widget file = /usr/www/users/clienr/clients/www.mroofing.co.za/wp-content/uploads/2023/06/demo-widgets-import-file_2023-06-08__07-44-07.json
+Customiser file = /usr/www/users/clienr/clients/www.mroofing.co.za/wp-content/uploads/2023/06/demo-customizer-import-file_2023-06-08__07-44-07.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Compaction
+[WARNING] Failed to import product_cat Dumpers
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Heaters
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_cat Power Tools
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Skid Steer Loaders
+[WARNING] Failed to import product_cat Telehandlers
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Vibratory Rammers
+[WARNING] Failed to import "WN GP2500 - Dependable Portable Power": Invalid post type product
+[WARNING] Failed to import "RD45 - Powerful And Versatile": Invalid post type product
+[WARNING] Failed to import "RC50 - Soil Compactor For Efficient Compaction": Invalid post type product
+[WARNING] Failed to import "WN PDT3 - 3-inch Diaphragm Pumps": Invalid post type product
+[WARNING] Failed to import "AS60e - Emission-Free Compaction": Invalid post type product
+[WARNING] Failed to import "HDR155 - HDR155 Direct Fired Radiant Heater": Invalid post type product
+[WARNING] Failed to import "WN TH627 - Versatile  Telehandler": Invalid post type product
+[WARNING] Failed to import "DV90 2020 - New Super Dumper II": Invalid post type product
+[WARNING] Failed to import "SW32 Series II - Vertical Lift Skid Steer Loader": Invalid post type product
+[WARNING] Failed to import "WNU GP3500 - Compactor Portable Power": Invalid post type product
+
+
+---Importing widgets---
+Sidebar Blog : 
+
+Search - No Title - Imported
+Categories - Categories - Imported
+Recent Posts Advanced - Recent Posts - Imported
+Tag Cloud - Tags - Imported
+Socials - Follow Us - Imported
+Text - No Title - Imported
+
+Sidebar Portfolio : 
+
+Recent Posts Advanced - Recent Posts - Imported
+
+Sidebar Footer 1 : 
+
+Text - No Title - Imported
+Socials - No Title - Imported
+
+Sidebar Footer 2 : 
+
+Links - About Industry - Imported
+
+Sidebar Footer 3 : 
+
+Links - Our Solutions - Imported
+
+Sidebar Footer 4 : 
+
+Information - Contact Us - Imported
+
+
+
+---Importing customiser settings---
+Customiser settings import finished!
+
+---ocdi/after_import---
+
